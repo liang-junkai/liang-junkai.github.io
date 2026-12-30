@@ -15,9 +15,9 @@ First and foremost, I will never share your email address or any other personal 
 
 ### Visitor map
 
-The homepage loads a world map from [Flag Counter](https://www.flagcounter.com/). When your browser requests the map, Flag Counter receives your IP address and browser information. It uses the IP address to estimate your country or region. The map and its public statistics show aggregate visitor counts and page views.
+The homepage loads a visitor map from [Stats4U](https://www.stats4u.net/maps). Stats4U uses the IP address of the request to estimate the city and country. The public map and geographic reports show approximate locations. VPNs, mobile networks, and proxies can make a visit appear in a different city.
 
-The map image does not set cookies. For details about how the service counts repeat visits and handles data on its own statistics pages, see [Flag Counter’s privacy policy](https://www.flagcounter.com/privacy.html).
+The map image sets no cookies. Stats4U receives browser information and may receive the referring site. It keeps IP addresses in server logs for 14 days and uses a daily hash to count visitors. See [Stats4U’s privacy policy](https://www.stats4u.net/privacy) for details.
 
 ### Log Files
 

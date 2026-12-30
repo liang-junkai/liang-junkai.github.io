@@ -62,9 +62,9 @@ I play badminton for five to ten hours a week and am always up for a match.
 
 {% if jekyll.environment == "production" %}
 <figure class="visitor-map" id="visitor-map">
-  <a href="https://info.flagcounter.com/MAN7"><img src="https://s05.flagcounter.com/map/MAN7/size_m/txt_15546D/border_FFFFFF/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
+  <a href="https://www.stats4u.net/live/6048256160"><img src="https://www.stats4u.net/c/6048256160-map_w.png?pal=rose&amp;bg=none&amp;kopf=0&amp;zahlen=0&amp;orte=1&amp;gr=125" alt="Visitor counter"></a>
   <figcaption>
-    <a href="https://info.flagcounter.com/MAN7">Visitors by country and region</a> · <a href="/terms/#visitor-map">Privacy</a>
+    <a href="https://www.stats4u.net/live/6048256160/geo">Visits by city</a> · <a href="https://www.stats4u.net/live/6048256160">Page views</a> · <a href="/terms/#visitor-map">Privacy</a>
   </figcaption>
 </figure>
 {% endif %}
