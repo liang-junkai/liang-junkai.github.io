@@ -2,51 +2,58 @@
 permalink: /
 title: "About me"
 author_profile: true
-redirect_from: 
+description: "Junkai Liang is a Ph.D. candidate at Peking University working on AI security, privacy, and verifiable machine learning."
+redirect_from:
   - "/wordpress/"
   - "/wordpress/index.html"
+  - "/resume"
+  - "/cv/"
 ---
 
-{% include base_path %}
+I am a Ph.D. candidate in the School of Computer Science at Peking University, advised by Prof. Zhonghai Wu and Prof. [Qingni Shen](https://ss.pku.edu.cn/sztd/xssbsz/c8def61feaf34062a1e801dff0c4628b.htm). I also work closely with [Zhi Zhang](https://zhangzhics.github.io/).
 
-I am a fourth-year Ph.D student at Peking University, fortunately advised by Prof. [Qingni Shen](https://www.ss.pku.edu.cn/teacherteam/teacherlist/1634-%E6%B2%88%E6%99%B4%E9%9C%93.html), Prof. Zhonghai Wu and work closely with [Zhi Zhang](https://zhangzhics.github.io/). Previously, I obtained my bachelor's degree in Computer Science Department in Nanjing University.
+How can we verify that a language model was trained as claimed without exposing the training data? I study this question using zero-knowledge proofs. I also investigate how hardware faults affect privacy guarantees and how AI agents respond to untrusted information from tools.
 
-My research interests are in the areas of the fault injection attack, cryptographic implementation analysis and zero knowledge proofs.
+[Selected publications]({{ '/publications/' | relative_url }}) · [Preprints]({{ '/publications/' | relative_url }}#preprints)
 
-### News!
-- [2025/11] Our paper "HyperSiniel: Guaranteed Output Delivery Comes (Almost) Free in Private Delegation of zkSNARKs" was accepted by *Transactions on Dependable and Secure Computing* (TDSC) ! Congratulations!!
-- [2025/09] I am in a research intern at Ant research lab this summer.
-- [2025/06] "Achilles" has been awarded the "Honorable Mentions" by Usenix Security 2025 (top 25 out of 2385 submissions).
+## News
 
-### Service
-* Reviewer for Conferences: WWW 2023-2024, AsiaCCS 2023-2024, MSN 2024
-* Reviewer for Journal: TDSC, Cyber Security
-  
-### Honors and Awards
-* [2025] Presidential Scholarship (Top 2%), Peking University
-* [2025] Ubiquant Scholarship, School of Computer Science of Peking University
+- **Nov 2026** · [Achilles](/publications/#achilles) won the [2026 Cybersecurity Award for Best Hardware and Physics Paper](https://ss.pku.edu.cn/xwzx/xwdt/72efc627d26c4010b9cfa3efb8f99264.htm).
+- **Oct 2026** · We released [zkLLMPoT](https://arxiv.org/abs/2610.08258), a preprint on zero-knowledge proofs of training for large language models.
+- **Jul 2026** · [PLONK-Hammer](/publications/#plonk-hammer) appeared at the Design Automation Conference (DAC).
+- **Mar 2026** · [HyperSiniel](/publications/#hypersiniel) appeared in *IEEE Transactions on Dependable and Secure Computing* after its acceptance in November 2025.
+- **Aug 2025** · [Achilles](/publications/#achilles) and our [SoK on zk-SNARKs](/publications/#zk-sok) appeared at USENIX Security. Achilles received an Honorable Mention.
 
-### Open-Source Contributions
-* [2024] [CVE-2024-1545](https://github.com/wolfSSL/wolfssl/blob/master/ChangeLog.md) Wolfssl EdDSA Rowhammer vulnerability
-* [2024] [CVE-2024-2881](https://github.com/wolfSSL/wolfssl/blob/master/ChangeLog.md) Wolfssl RSA Rowhammer vulnerability
+## Education and research experience
 
-### Educational Background
-* [2022-present] Ph.D Student in Computer Science Department, Peking University
-  * Supervisor: Prof. Zhonghai Wu
-* [2018-2022] B.S. in Computer Science Department, Nanjing University
+- **2022–present** · Ph.D. candidate in computer science, Peking University.
+- **2026** · Research visits to Singapore Management University and the National University of Singapore.
+- **2025–2026** · Research at Ant Group on differential privacy in machine learning.
+- **2018–2022** · B.S. in computer science, Nanjing University.
 
-### Fun Facts
-* I enjoy sports, particularly good at badminton. I accept any challenge from badminton players and I am willing to challenge any active players. I allocate 5-10 hours per week for badminton.
-* My friend [Xin Zhang](https://zhangxin00.github.io/), his favorite color is <font color="#00bb00">green</font>  because it typically symbolizes acceptance.
+## Academic service
 
-### Friend Links
+- Program Committee, [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)
+- Artifact Evaluation Committee, [USENIX Security 2026](https://www.usenix.org/conference/usenixsecurity26)
+- Conference reviewer for WWW and AsiaCCS (2023–2024) and MSN (2024)
+- Journal reviewer for *IEEE Transactions on Dependable and Secure Computing* and *Cybersecurity*
 
-* [Xin Zhang (Peking University)](https://zhangxin00.github.io/)
-* [Shengfang Zhai (National University of Singapore)](https://zhaisf.github.io/)
+## Honors and awards
 
+- **2026** · Cybersecurity Award, Best Hardware and Physics Paper for *Achilles*
+- **2025** · USENIX Security Honorable Mention for *Achilles*
+- **2025** · Presidential Scholarship (top 2%), Peking University
+- **2025** · Ubiquant Scholarship, School of Computer Science, Peking University
 
+## Open-source contributions
 
+- **2024** · wolfSSL security reports [CVE-2024-1545](https://www.cve.org/CVERecord?id=CVE-2024-1545) and [CVE-2024-2881](https://www.cve.org/CVERecord?id=CVE-2024-2881)
 
+## Beyond research
 
+I play badminton for five to ten hours a week and am always up for a match.
 
+## Friends
 
+- [Xin Zhang](https://zhangxin00.github.io/) likes green because it reminds him of a paper acceptance.
+- [Shengfang Zhai](https://zhaisf.github.io/)

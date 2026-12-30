@@ -1,0 +1,61 @@
+.paper-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.4em;
+  margin: 1em 0;
+  font-size: 0.9em;
+}
+
+.paper-year {
+  margin: 1.4em 0 0.7em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $border-color;
+  font-size: 1.2em;
+}
+
+.paper-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.paper-year, .paper-entry {
+  scroll-margin-top: 5.5rem;
+}
+
+.paper-entry {
+  margin: 0 0 1.6em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+
+  h3 {
+    margin: 0 0 0.22em;
+    font-size: 1em;
+    line-height: 1.4;
+  }
+
+  h3 a {
+    color: #15546d;
+    text-decoration: none;
+    &:hover, &:focus { text-decoration: underline; }
+  }
+
+  .paper-authors, .paper-venue { font-size: 0.88em; }
+  .paper-venue { margin-top: 0.15em; }
+  .paper-venue a { margin-left: 0.55em; }
+
+  .paper-award {
+    color: #12624c;
+    font-size: 0.84em;
+    font-weight: 600;
+    margin-top: 0.2em;
+    a { color: inherit; }
+  }
+}
+
+.paper-nav a, .paper-venue a, .page__content a {
+  color: #166783;
+  text-underline-offset: 0.15em;
+
+  &:hover, &:focus { color: #103d55; }
+}

@@ -1,0 +1,83 @@
+# List published work in reverse chronological order, using the issue year for journals.
+# Keep preprints separate. Move an entry when the published record becomes available.
+- id: plonk-hammer
+  title: "PLONK-Hammer: Breaking Input Privacy of PLONK Proving Systems via Rowhammer"
+  authors: [Zhiwen Zhang, Junkai Liang, Xin Zhang, Qingni Shen, Cong Li, Yuejian Fang]
+  type: conference
+  year: 2026
+  venue: "63rd ACM/IEEE Design Automation Conference (DAC)"
+  url: https://doi.org/10.1145/3770743.3804381
+
+- id: hypersiniel
+  title: "HyperSiniel: Guaranteed Output Delivery Comes (Almost) Free in Private Delegation of zkSNARKs"
+  authors: [Yunbo Yang, Yuejia Cheng, Junkai Liang, Kailun Wang, Xuanming Liu, Xiaoguo Li, Jianfei Sun, Jiachen Shen, Xiaolei Dong, Zhenfu Cao, Meng Hao, Guomin Yang, Robert H. Deng, Kui Ren]
+  type: journal
+  year: 2026
+  venue: "IEEE Transactions on Dependable and Secure Computing (TDSC), 23(2), 3769–3783"
+  url: https://doi.org/10.1109/TDSC.2025.3641201
+
+- id: advaudio
+  title: "AdvAudio: A New Information Hiding Method via Fooling Automatic Speech Recognition Model"
+  authors: [Xiangqi Wang, Yehao Kong, Luyuan Xie, Shengfang Zhai, Tairui Wang, Boyan Chen, Junkai Liang, Xin Zhang]
+  type: journal
+  year: 2025
+  venue: "ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 24(8), Article 76"
+  url: https://doi.org/10.1145/3748309
+
+- id: achilles
+  title: "Achilles: A Formal Framework of Leaking Secrets from Signature Schemes via Rowhammer"
+  authors: [Junkai Liang, Zhi Zhang, Xin Zhang, Qingni Shen, Yansong Gao, Xingliang Yuan, Haiyang Xue, Pengfei Wu, Zhonghai Wu]
+  type: conference
+  year: 2025
+  venue: "34th USENIX Security Symposium, 6757–6776"
+  url: https://www.usenix.org/conference/usenixsecurity25/presentation/liang-achilles
+  pdf: https://www.usenix.org/system/files/usenixsecurity25-liang-achilles.pdf
+  code: https://github.com/liang-junkai/Achilles
+  awards:
+    - name: "USENIX Security 2025 Honorable Mention"
+    - name: "Cybersecurity Award 2026 · Best Hardware and Physics Paper"
+      url: https://ss.pku.edu.cn/xwzx/xwdt/72efc627d26c4010b9cfa3efb8f99264.htm
+
+- id: zk-sok
+  title: "SoK: Understanding zk-SNARKs: The Gap Between Research and Practice"
+  authors: [Junkai Liang, Daqi Hu, Pengfei Wu, Yunbo Yang, Qingni Shen, Zhonghai Wu]
+  type: conference
+  year: 2025
+  venue: "34th USENIX Security Symposium, 2085–2104"
+  url: https://www.usenix.org/conference/usenixsecurity25/presentation/liang-sok
+  pdf: https://www.usenix.org/system/files/usenixsecurity25-liang-sok.pdf
+  code: https://github.com/zk-lover/zk-sok
+
+- id: zk-hammer
+  title: "ZK-Hammer: Leaking Secrets from Zero-Knowledge Proofs via Rowhammer"
+  authors: [Junkai Liang, Xin Zhang, Daqi Hu, Qingni Shen, Yuejian Fang, Zhonghai Wu]
+  type: conference
+  year: 2025
+  venue: "62nd Design Automation Conference (DAC)"
+  url: https://doi.org/10.1109/DAC63849.2025.11133021
+  pdf: /files/zkhammer.pdf
+
+- id: payment
+  title: "A lattice-based privacy-preserving decentralized multi-party payment scheme"
+  authors: [Jisheng Dong, Qingni Shen, Junkai Liang, Cong Li, Xinyu Feng, Yuejian Fang]
+  type: journal
+  year: 2025
+  venue: "Computer Networks, 262, Article 111129"
+  url: https://doi.org/10.1016/j.comnet.2025.111129
+
+- id: sm9
+  title: "Hierarchical identity-based broadcast inner product functional encryption based on SM9"
+  authors: [Cong Li, Junkai Liang, Yujia Ding, Qingni Shen, Zhonghai Wu]
+  type: journal
+  year: 2024
+  venue: "Scientia Sinica Informationis, 54(6), 1400–1418 (in Chinese)"
+  url: https://www.sciengine.com/SSI/doi/10.1360/SSI-2023-0232
+
+- id: zkllmpot
+  title: "zkLLMPoT: Efficient Zero Knowledge Proof of Training for Large Language Models"
+  authors: [Junkai Liang, Zhanpeng Guo, Pengfei Wu, Qingni Shen, Jiaheng Zhang, Zhonghai Wu, Haiyang Xue, Shengfang Zhai]
+  type: preprint
+  year: 2026
+  venue: "arXiv:2610.08258"
+  url: https://arxiv.org/abs/2610.08258
+  pdf: https://arxiv.org/pdf/2610.08258

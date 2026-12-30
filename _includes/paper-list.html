@@ -1,0 +1,20 @@
+<ol class="paper-list">
+  {% for paper in include.papers %}
+    <li id="{{ paper.id }}" class="paper-entry">
+      <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+      <div class="paper-authors">
+        {% for author in paper.authors %}{% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+      </div>
+      <div class="paper-venue">
+        <cite>{{ paper.venue | escape }}</cite>, {{ paper.year }}
+        {% if paper.pdf %}<a href="{{ paper.pdf | escape }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
+        {% if paper.code %}<a href="{{ paper.code | escape }}" aria-label="Code for {{ paper.title | escape }}">Code</a>{% endif %}
+      </div>
+      {% for award in paper.awards %}
+        <div class="paper-award">
+          {% if award.url %}<a href="{{ award.url | escape }}">{{ award.name | escape }}</a>{% else %}{{ award.name | escape }}{% endif %}
+        </div>
+      {% endfor %}
+    </li>
+  {% endfor %}
+</ol>
