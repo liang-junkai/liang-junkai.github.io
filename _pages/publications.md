@@ -3,6 +3,7 @@ layout: archive
 title: "Selected Publications"
 permalink: /publications/
 author_profile: true
+show_avatar: false
 description: "Publications and preprints by Junkai Liang on AI security, privacy, hardware security, and zero-knowledge proofs."
 ---
 

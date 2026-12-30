@@ -1,4 +1,4 @@
-# List published work in reverse chronological order, using the issue year for journals.
+# List years newest first. The order within each year sets the display order.
 # Keep preprints separate. Move an entry when the published record becomes available.
 - id: plonk-hammer
   title: "PLONK-Hammer: Breaking Input Privacy of PLONK Proving Systems via Rowhammer"
@@ -15,14 +15,6 @@
   year: 2026
   venue: "IEEE Transactions on Dependable and Secure Computing (TDSC), 23(2), 3769–3783"
   url: https://doi.org/10.1109/TDSC.2025.3641201
-
-- id: advaudio
-  title: "AdvAudio: A New Information Hiding Method via Fooling Automatic Speech Recognition Model"
-  authors: [Xiangqi Wang, Yehao Kong, Luyuan Xie, Shengfang Zhai, Tairui Wang, Boyan Chen, Junkai Liang, Xin Zhang]
-  type: journal
-  year: 2025
-  venue: "ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 24(8), Article 76"
-  url: https://doi.org/10.1145/3748309
 
 - id: achilles
   title: "Achilles: A Formal Framework of Leaking Secrets from Signature Schemes via Rowhammer"
@@ -64,6 +56,14 @@
   year: 2025
   venue: "Computer Networks, 262, Article 111129"
   url: https://doi.org/10.1016/j.comnet.2025.111129
+
+- id: advaudio
+  title: "AdvAudio: A New Information Hiding Method via Fooling Automatic Speech Recognition Model"
+  authors: [Xiangqi Wang, Yehao Kong, Luyuan Xie, Shengfang Zhai, Tairui Wang, Boyan Chen, Junkai Liang, Xin Zhang]
+  type: journal
+  year: 2025
+  venue: "ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 24(8), Article 76"
+  url: https://doi.org/10.1145/3748309
 
 - id: sm9
   title: "Hierarchical identity-based broadcast inner product functional encryption based on SM9"

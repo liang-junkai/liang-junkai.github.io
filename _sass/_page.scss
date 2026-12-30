@@ -111,17 +111,10 @@
   scroll-margin-top: 5.5rem;
 }
 
-.news-flowers {
-  width: 2.45em;
-  height: auto;
-  margin-left: 0.1em;
-  vertical-align: -0.18em;
-}
-
 .news-list {
   // Keep the News heading visible for links to the former awards section.
   scroll-margin-top: 9rem;
-  padding-left: 1.6em;
+  padding-left: 2em;
   list-style: none;
 
   li {
@@ -129,18 +122,24 @@
     margin-bottom: 0.75em;
   }
 
-  li::before {
+  li:not(.news-award)::before {
     content: "";
     position: absolute;
-    left: -1.55em;
+    left: -1.75em;
     top: 0.18em;
     width: 1.1em;
     height: 1.1em;
     background: radial-gradient(circle, #538e99 21%, transparent 23%);
   }
 
-  .news-award::before {
-    background: url("../../images/award-flower.svg") center / contain no-repeat;
+  .award-roses {
+    position: absolute;
+    right: calc(100% + 0.55em);
+    top: 0;
+    white-space: nowrap;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    font-size: 0.72em;
+    line-height: 2;
   }
 }
 
