@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-30
 ---
 
 {% include base_path %}
@@ -12,6 +12,12 @@ modified: 2016-06-06
 The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
 
 First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+
+### Visitor map
+
+The homepage loads a world map from [Flag Counter](https://www.flagcounter.com/). When your browser requests the map, Flag Counter receives your IP address and browser information. It uses the IP address to estimate your country or region. The map and its public statistics show aggregate visitor counts and page views.
+
+The map image does not set cookies. For details about how the service counts repeat visits and handles data on its own statistics pages, see [Flag Counter’s privacy policy](https://www.flagcounter.com/privacy.html).
 
 ### Log Files
 

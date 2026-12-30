@@ -2,7 +2,7 @@
 permalink: /
 title: "About me"
 author_profile: true
-description: "Junkai Liang is a Ph.D. candidate at Peking University working on AI security, privacy, and verifiable machine learning."
+description: "Junkai Liang is a Ph.D. candidate at Peking University studying AI security, applied cryptography, and trustworthy AI systems."
 redirect_from:
   - "/wordpress/"
   - "/wordpress/index.html"
@@ -10,9 +10,15 @@ redirect_from:
   - "/cv/"
 ---
 
-I am a Ph.D. candidate in the School of Computer Science at Peking University, advised by Prof. Zhonghai Wu and Prof. [Qingni Shen](https://ss.pku.edu.cn/sztd/xssbsz/c8def61feaf34062a1e801dff0c4628b.htm). I also work closely with [Zhi Zhang](https://zhangzhics.github.io/).
+I am a Ph.D. candidate in the School of Computer Science at Peking University, advised by Prof. Zhonghai Wu and Prof. [Qingni Shen](https://ss.pku.edu.cn/sztd/xssbsz/c8def61feaf34062a1e801dff0c4628b.htm). I am also advised by [Zhi Zhang](https://zhangzhics.github.io/).
 
-How can we verify that a language model was trained as claimed without exposing the training data? I study this question using zero-knowledge proofs. I also investigate how hardware faults affect privacy guarantees and how AI agents respond to untrusted information from tools.
+I’m broadly interested in AI security. During my Ph.D., I’ve designed and evaluated attacks to uncover vulnerabilities in applied cryptography. I now draw on advances in cryptography and systems security to make AI systems more trustworthy and secure.
+
+**Current research interests**
+
+- Understanding and explaining the behavior of uncensored AI models
+- Post-training vision-language models (VLMs) for cybersecurity
+- AI agent systems for cyberattacks and countermeasures
 
 [Selected publications]({{ '/publications/' | relative_url }}) · [Preprints]({{ '/publications/' | relative_url }}#preprints)
 
@@ -53,3 +59,12 @@ I play badminton for five to ten hours a week and am always up for a match.
 
 - [Xin Zhang](https://zhangxin00.github.io/) likes green because it reminds him of a paper acceptance.
 - [Shengfang Zhai](https://zhaisf.github.io/)
+
+{% if jekyll.environment == "production" %}
+<figure class="visitor-map" id="visitor-map">
+  <a href="https://info.flagcounter.com/MAN7"><img src="https://s05.flagcounter.com/map/MAN7/size_m/txt_15546D/border_FFFFFF/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
+  <figcaption>
+    <a href="https://info.flagcounter.com/MAN7">Visitors by country and region</a> · <a href="/terms/#visitor-map">Privacy</a>
+  </figcaption>
+</figure>
+{% endif %}

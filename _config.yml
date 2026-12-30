@@ -11,7 +11,7 @@ title                    : "Junkai Liang"
 title_separator          : "-"
 name                     : &name "Junkai Liang"
 url                      : https://liang-junkai.github.io
-description              : "Junkai Liang · AI security, privacy, and verifiable machine learning at Peking University."
+description              : "Junkai Liang · AI security, applied cryptography, and trustworthy AI systems at Peking University."
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "liang-junkai/liang-junkai.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
