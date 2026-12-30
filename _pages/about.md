@@ -16,13 +16,16 @@ How can we verify that a language model was trained as claimed without exposing 
 
 [Selected publications]({{ '/publications/' | relative_url }}) · [Preprints]({{ '/publications/' | relative_url }}#preprints)
 
-## News
+## News ![]({{ '/images/news-flowers.svg' | relative_url }}){: .news-flowers aria-hidden="true"}
+{: #news}
 
-- **Nov 2026** · [Achilles](/publications/#achilles) won the [2026 Cybersecurity Award for Best Hardware and Physics Paper](https://ss.pku.edu.cn/xwzx/xwdt/72efc627d26c4010b9cfa3efb8f99264.htm).
+- {: .news-award} **Nov 2026** · Our paper [Achilles](/publications/#achilles) won the [2026 Cybersecurity Award for Best Hardware and Physics Paper](https://ss.pku.edu.cn/xwzx/xwdt/72efc627d26c4010b9cfa3efb8f99264.htm)! I’m thrilled to share this honor with my coauthors.
 - **Oct 2026** · We released [zkLLMPoT](https://arxiv.org/abs/2610.08258), a preprint on zero-knowledge proofs of training for large language models.
 - **Jul 2026** · [PLONK-Hammer](/publications/#plonk-hammer) appeared at the Design Automation Conference (DAC).
 - **Mar 2026** · [HyperSiniel](/publications/#hypersiniel) appeared in *IEEE Transactions on Dependable and Secure Computing* after its acceptance in November 2025.
-- **Aug 2025** · [Achilles](/publications/#achilles) and our [SoK on zk-SNARKs](/publications/#zk-sok) appeared at USENIX Security. Achilles received an Honorable Mention.
+- {: .news-award} **Aug 2025** · We had two papers at USENIX Security, [Achilles](/publications/#achilles) and our [SoK on zk-SNARKs](/publications/#zk-sok). To top it off, *Achilles* earned an **Honorable Mention**!
+- {: .news-award} **2025** · I’m delighted to have received Peking University’s **Presidential Scholarship** (top 2%) and the **Ubiquant Scholarship** from the School of Computer Science. Many thanks to my mentors and labmates!
+{: #honors-and-awards .news-list}
 
 ## Education and research experience
 
@@ -37,13 +40,6 @@ How can we verify that a language model was trained as claimed without exposing 
 - Artifact Evaluation Committee, [USENIX Security 2026](https://www.usenix.org/conference/usenixsecurity26)
 - Conference reviewer for WWW and AsiaCCS (2023–2024) and MSN (2024)
 - Journal reviewer for *IEEE Transactions on Dependable and Secure Computing* and *Cybersecurity*
-
-## Honors and awards
-
-- **2026** · Cybersecurity Award, Best Hardware and Physics Paper for *Achilles*
-- **2025** · USENIX Security Honorable Mention for *Achilles*
-- **2025** · Presidential Scholarship (top 2%), Peking University
-- **2025** · Ubiquant Scholarship, School of Computer Science, Peking University
 
 ## Open-source contributions
 

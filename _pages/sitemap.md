@@ -6,10 +6,9 @@ author_profile: true
 ---
 
 - [About me]({{ '/' | relative_url }})
-  - [News](/#news)
+  - [News and awards](/#news)
   - [Education and research experience](/#education-and-research-experience)
   - [Academic service](/#academic-service)
-  - [Honors and awards](/#honors-and-awards)
   - [Open-source contributions](/#open-source-contributions)
 - [Selected publications]({{ '/publications/' | relative_url }})
   - [Preprints](/publications/#preprints)

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 42">
+  <defs>
+    <g id="bloom">
+      <g id="pair" fill="currentColor">
+        <ellipse cy="-7.5" rx="5.6" ry="8"/>
+        <ellipse cy="-7.5" rx="5.6" ry="8" transform="rotate(72)"/>
+      </g>
+      <use href="#pair" transform="rotate(144)"/>
+      <ellipse cy="-7.5" rx="5.6" ry="8" fill="currentColor" transform="rotate(288)"/>
+      <circle r="5.3" fill="#fff6c9"/>
+      <circle r="3.5" fill="#ed9823"/>
+    </g>
+  </defs>
+  <path d="M8 32Q39 45 81 16M38 37Q29 33 25 21M47 34Q60 30 64 14"
+        fill="none" stroke="#489477" stroke-width="2.2" stroke-linecap="round"/>
+  <path fill="#69ac83" d="M17 35Q5 37 1 23Q14 21 17 35M55 31Q68 19 80 31Q68 39 55 31M42 30Q35 16 46 6Q55 17 42 30"/>
+  <path fill="#40866c" d="M31 36Q17 28 10 41Q25 44 31 36M69 22Q71 8 88 10Q84 22 69 22"/>
+  <use href="#bloom" color="#f27b92" transform="translate(24 17) rotate(-12)"/>
+  <use href="#bloom" color="#ffbf42" transform="translate(61 12) rotate(18) scale(.74)"/>
+  <use href="#bloom" color="#a393df" transform="translate(47 30) rotate(-6) scale(.65)"/>
+</svg>
